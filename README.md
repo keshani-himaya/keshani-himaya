@@ -71,19 +71,6 @@
 
 ---
 
-## 📊 GitHub Statistics
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=keshani-himay&show_icons=true&theme=midnight-purple&hide_border=true" width="48%" />
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=keshani-himay&layout=compact&theme=midnight-purple&hide_border=true" width="48%" />
-
-<img src="https://streak-stats.demolab.com?user=keshani-himay&theme=midnight-purple&hide_border=true" width="70%" />
-
-</div>
-
----
 
 ## 📫 Connect With Me
 
